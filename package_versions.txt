@@ -73,14 +73,14 @@ Openur.Mono.Unix                                             7.1.0.256         d
 Polly                                                        8.9.1             dotnet  (+5 duplicates)  
 Polly.Contrib.WaitAndRetry                                   1.1.1             dotnet  (+7 duplicates)  
 Polly.Core                                                   8.9.1             dotnet  (+5 duplicates)  
-Radarr                                                       7.1.2             dotnet                   
-Radarr.Api.V3                                                7.1.2             dotnet                   
-Radarr.Common                                                7.1.2             dotnet                   
-Radarr.Core                                                  7.1.2             dotnet                   
-Radarr.Host                                                  7.1.2             dotnet                   
-Radarr.Http                                                  7.1.2             dotnet                   
-Radarr.Mono                                                  7.1.2             dotnet                   
-Radarr.SignalR                                               7.1.2             dotnet                   
+Radarr                                                       7.2.0             dotnet                   
+Radarr.Api.V3                                                7.2.0             dotnet                   
+Radarr.Common                                                7.2.0             dotnet                   
+Radarr.Core                                                  7.2.0             dotnet                   
+Radarr.Host                                                  7.2.0             dotnet                   
+Radarr.Http                                                  7.2.0             dotnet                   
+Radarr.Mono                                                  7.2.0             dotnet                   
+Radarr.SignalR                                               7.2.0             dotnet                   
 ReusableTasks                                                4.0.0             dotnet  (+5 duplicates)  
 Sentry                                                       5.16.3            dotnet  (+7 duplicates)  
 SharpZipLib                                                  1.4.2             dotnet  (+7 duplicates)  
@@ -115,7 +115,7 @@ icu-data-en                                                  78.3-r0           a
 icu-libs                                                     78.3-r0           apk                      
 keyutils-libs                                                1.6.3-r4          apk                      
 krb5-conf                                                    1.0-r2            apk                      
-krb5-libs                                                    1.22.4-r0         apk                      
+krb5-libs                                                    1.22.5-r0         apk                      
 libapk                                                       3.0.12-r0         apk                      
 libcom_err                                                   1.47.4-r0         apk                      
 libcrypto3                                                   3.5.10-r0         apk                      
