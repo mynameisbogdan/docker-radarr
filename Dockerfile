@@ -19,6 +19,7 @@ COPY --chown=0:0 --chmod=755 \
 RUN set -eux && \
   echo "**** install packages ****" && \
   apk add --no-cache --upgrade \
+    busybox \
     bash \
     ca-certificates \
     catatonit \
